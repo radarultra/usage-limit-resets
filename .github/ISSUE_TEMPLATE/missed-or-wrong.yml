@@ -1,0 +1,30 @@
+name: Missed or wrong reset / 漏报或报错
+description: A reset announcement or confirmation is missing or recorded wrong. / 有重置预告或确认没收录，或记录有误。
+title: "[Missed or wrong] "
+labels: []
+body:
+  - type: input
+    id: post
+    attributes:
+      label: Original post link / 原帖链接
+      description: The official post that announces or confirms the reset. / 官方发布预告或确认的那条帖子。
+      placeholder: https://x.com/...
+    validations:
+      required: true
+  - type: input
+    id: product
+    attributes:
+      label: Product / 产品
+      placeholder: Codex, Claude, Antigravity...
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Related release, if any / 相关 Release（如有）
+      description: Link to the release that is wrong. Leave empty if it is missing. / 记录有误时贴对应 Release 链接；漏报留空即可。
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong? / 哪里不对？
+      description: Optional. / 选填。
