@@ -1,0 +1,23 @@
+name: Track another tool / 想追踪另一个工具
+description: Suggest a tool whose usage limit resets should be tracked here. / 推荐一个也想追踪额度重置的工具。
+title: "[Track] "
+labels: []
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool / 工具
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official accounts or pages that announce resets / 发布重置消息的官方账号或页面
+      description: One link per line. / 每行一个链接。
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example reset post / 重置帖子示例
+      description: Optional. A past post announcing a reset helps us check the source. / 选填。贴一条过去的重置帖子，方便核对来源。
