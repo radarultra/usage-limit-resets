@@ -14,7 +14,7 @@ To follow all products, choose **Watch → Custom → Releases**, or subscribe t
 
 | Product | Last reset | This year (UTC) | Total | Official sources | Releases | Follow |
 | --- | --- | ---: | ---: | --- | --- | --- |
-| [Codex](https://radarultra.com/codex?utm_source=github&utm_campaign=readme&utm_content=codex) | 2026-12-03 | 62 | 69 | [&#64;thsottiaux](https://x.com/thsottiaux), [&#64;ajambrosino](https://x.com/ajambrosino) | [Releases](https://github.com/radarultra/usage-limit-resets/releases?q=tag%3Acodex-) | [Subscribe](https://github.com/radarultra/usage-limit-resets/issues/1) |
+| [Codex](https://radarultra.com/codex?utm_source=github&utm_campaign=readme&utm_content=codex) | 2026-12-12 | 63 | 70 | [&#64;thsottiaux](https://x.com/thsottiaux), [&#64;ajambrosino](https://x.com/ajambrosino) | [Releases](https://github.com/radarultra/usage-limit-resets/releases?q=tag%3Acodex-) | [Subscribe](https://github.com/radarultra/usage-limit-resets/issues/1) |
 | [Antigravity](https://radarultra.com/antigravity?utm_source=github&utm_campaign=readme&utm_content=antigravity) | 2026-12-05 | 19 | 19 | [@\_mohansolo](https://x.com/_mohansolo), [&#64;googleaidevs](https://x.com/googleaidevs) | [Releases](https://github.com/radarultra/usage-limit-resets/releases?q=tag%3Aantigravity-) | [Subscribe](https://github.com/radarultra/usage-limit-resets/issues/2) |
 | [Claude](https://radarultra.com/claude?utm_source=github&utm_campaign=readme&utm_content=claude) | 2026-11-10 | 15 | 15 | [&#64;ClaudeDevs](https://x.com/ClaudeDevs) | [Releases](https://github.com/radarultra/usage-limit-resets/releases?q=tag%3Aclaude-) | [Subscribe](https://github.com/radarultra/usage-limit-resets/issues/3) |
 
